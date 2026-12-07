@@ -4,10 +4,6 @@ A [Claude](https://claude.ai) skill that turns an Edfinity homework assignment i
 print-ready PDF: every problem with its point value, blank space to work, and a box for the
 final answer. Print it, work it on paper, then type your answers into Edfinity.
 
-![Title page, problem page and optional answer key](docs/images/preview.png)
-
-*Sample output, built from [`examples/edfinity_hw0.tex`](examples/edfinity_hw0.tex). The problems in it are made up for this demo.*
-
 ## What it does
 
 1. **Finds the assignment.** You give Claude a Canvas assignment link (or just say "do HW 18").
@@ -37,10 +33,6 @@ Before it starts, Claude asks three quick questions:
 Page breaks are automatic: a problem is never split from its answer box, whatever spacing you pick.
 The delivered `.tex` file records your choices at the top (`\workscale`, `\nocoverpage`), so you can
 change them and recompile.
-
-| With title page | Without title page |
-|---|---|
-| ![Title page](docs/images/title_page.png) | ![No title page](docs/images/no_title_page.png) |
 
 ## Install
 
